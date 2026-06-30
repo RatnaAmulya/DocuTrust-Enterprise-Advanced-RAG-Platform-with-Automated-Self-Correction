@@ -1,0 +1,983 @@
+[
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p1_c0",
+    "text": "UNIT-II: Source Code Management (GIT) \nThe need for source code control, The history of source code management, Roles and code, source \ncode management system and migrations. What is Version Control and GIT, GIT Installation, GIT \nfeatures, GIT workflow, working with remote repository, GIT commands, GIT branching, GIT \nstaging and collaboration. UNIT TESTING - CODE COVERAGE: Junit, nUnit& Code Coverage \nwith Sonar Qube, SonarQube - Code Quality Analysis. \n \nWhat is Source Control?  \n• Source control in system design  is the practice of managing and coordinating changes to a \nproject's source code using a version control system (VCS). This system enables multiple \ndevelopers to work on the same codebase simultaneously without conflicts, providing a \ncentralized or distributed repository whe",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 1,
+      "chunk_index": 0
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p1_c1",
+    "text": "me codebase simultaneously without conflicts, providing a \ncentralized or distributed repository where all code changes are stored and tracked. \n• Source control systems, like Git etc, maintain a history of every change, detailing who made \nthe change, when it was made, and what exactly was altered. \n• This historical record allows for efficient collaboration, as developers can branch off the main \ncodebase to work on new features or fixes independently and merge their work back into the \nmain codebase once it's ready. \n• Additionally, source control systems support features like code reviews, automated testing, \nand continuous integration, ensuring that the code remains stable and high-quality.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 1,
+      "chunk_index": 1
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p1_c2",
+    "text": "mated testing, \nand continuous integration, ensuring that the code remains stable and high-quality. \nThe need for source code control:  \nSource code control (also known as version control) is an essential part of DevOps practices.  \n• Collaboration: Source code control allows multiple team members to work on the same \ncodebase simultaneously and track each other's changes. \n• Traceability: Source code control systems provide a complete history of changes to the code, \nenabling teams to trace bugs, understand why specific changes were made, and roll back to \nprevious versions if necessary. \n• Branching and merging: Teams can create separate branches for different features or bug \nfixes, then merge the changes back into the main codebase.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 1,
+      "chunk_index": 2
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p1_c3",
+    "text": "branches for different features or bug \nfixes, then merge the changes back into the main codebase. This helps to ensure that different \nparts of the code can be developed independently, without interfering with each other. \n• Continuous integration and delivery: Source code control systems are integral to \ncontinuous integration and delivery (CI/CD) pipelines, where changes to the code are \nautomatically built, tested, and deployed to production. \n• In summary, source code control is a critical component of DevOps practices, as it enables \nteams to collaborate, manage changes to code, and automate the delivery of software. \nWhy is source control important?  \n• Implementing source control in software development offers several key benefits:",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 1,
+      "chunk_index": 3
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p2_c4",
+    "text": "• Better collaboration : Multiple developers can work on the same codebase simultaneously \nwithout overwriting each other's changes. \n• History tracking : Every change is recorded, providing a detailed history that can be reviewed \nor reverted if needed. \n• Branching and merging : Developers can create branches to work on features or fixes \nindependently and merge them back into the main codebase when ready. \n• Backup and recovery : Source control systems serve as a backup, allowing recovery of lost \nor corrupted code. \n• Accountability : Changes are attributed to specific individuals, promoting responsibility and \ntraceability. \nHistory of source code management  \n• The history of source code management (SCM) in DevOps dates back to the early days of \nsoftware development.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 2,
+      "chunk_index": 4
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p2_c5",
+    "text": "ry of source code management (SCM) in DevOps dates back to the early days of \nsoftware development. Early SCM systems were simple and focused on tracking changes to \nsource code over time. \n• In the late 1990s and early 2000s, the open-source movement and the rise of the internet led \nto a proliferation of new SCM tools, including CVS (Concurrent Versions System), \nSubversion, and Git. These systems made it easier for developers to collaborate on projects, \nmanage multiple versions of code, and automate the build, test, and deployment process. \n• As DevOps emerged as a software development methodology in the mid-2000s, SCM became \nan integral part of the DevOps toolchain. DevOps teams adopted Git as their SCM tool of \nchoice, leveraging its distributed nature, branch and merge capabilities",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 2,
+      "chunk_index": 5
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p2_c6",
+    "text": "d Git as their SCM tool of \nchoice, leveraging its distributed nature, branch and merge capabilities, and integration with \nCI/CD pipelines. \n• Today, Git is the most widely used SCM system in the world, and is a critical component of \nDevOps practices. With the rise of cloud-based platforms, modern SCM systems also offer \nfeatures like collaboration, code reviews, and integrated issue tracking. \nRoles and code in Devops  \n• In DevOps, roles and code play a critical role in the development, delivery, and operation of \nsoftware. \nRoles: \n• Development team: responsible for writing and testing code. \n• Operations team: responsible for the deployment and maintenance of the code in production. \n• DevOps team: responsible for bridging the gap between development and operations, ensuring \nthat c",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 2,
+      "chunk_index": 6
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p2_c7",
+    "text": "• DevOps team: responsible for bridging the gap between development and operations, ensuring \nthat code is delivered quickly and reliably to production. \nCode: \n• Code is the backbone of DevOps and represents the software that is being developed, tested, \ndeployed, and maintained.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 2,
+      "chunk_index": 7
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p3_c8",
+    "text": "• Code is managed using source code control systems like Git, which provide a way to track \nchanges to the code over time, collaborate on the code with other team members, and automate \nthe build, test, and deployment process. \n• Code is continuously integrated and tested, ensuring that any changes to the code do not cause \nunintended consequences in the production environment. \n• In conclusion, both roles and code play a critical role in DevOps. Teams work together to \nensure that code is developed, tested, and delivered quickly and reliably to production, while \noperations teams maintain the code in production and respond to any issues that arise. \n• Overall, SCM has been an important part of the evolution of DevOps, enabling teams to \ncollaborate, manage code changes, and automate the s",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 3,
+      "chunk_index": 8
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p3_c9",
+    "text": "of the evolution of DevOps, enabling teams to \ncollaborate, manage code changes, and automate the software delivery process. \nSource code management system and migrations  \n• A source code management (SCM) system is a software application that provides version \ncontrol for source code. It tracks changes made to the code over time, enabling teams to revert \nto previous versions if necessary, and helps ensure that code can be collaborated on by \nmultiple team members. \n• SCM systems typically provide features such as version tracking, branching and merging, \nchange history, and rollback capabilities. Some popular SCM systems include Git, \nSubversion, Mercurial, and Microsoft Team Foundation Server.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 3,
+      "chunk_index": 9
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p3_c10",
+    "text": "Some popular SCM systems include Git, \nSubversion, Mercurial, and Microsoft Team Foundation Server. \n• Source code management (SCM) systems are often used to manage code migrations, which \nare the process of moving code from one environment to another. This is typically done as \npart of a software development project, where code is moved from a development \nenvironment to a testing environment and finally to a production environment. \nSCM systems provide a number of benefits for managing code migrations, including: \n1. Version control  \n2. Branching and merging  \n3. Rollback  \n4. Collaboration  \n5. Automation  \n \n Version control : SCM systems keep a record of all changes to the code, enabling teams to track \nthe code as it moves through different environments.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 3,
+      "chunk_index": 10
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p3_c11",
+    "text": "changes to the code, enabling teams to track \nthe code as it moves through different environments. \n• Purpose of Version Control:  \n• Multiple people can work simultaneously on a single project. Everyone works on and \nedits their own copy of the files and it is up to them when they wish to share the \nchanges made by them with the rest of the team.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 3,
+      "chunk_index": 11
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p4_c12",
+    "text": "• It also enables one person to use multiple computers to work on a project, so it is \nvaluable even if you are working by yourself. \n• It integrates the work that is done simultaneously by different members of the team. \nIn some rare cases, when conflicting edits are made by two people to the same line of \na file, then human assistance is requested by the version control system in deciding \nwhat should be done. \n• Version control provides access to the historical versions of a project. This is insurance \nagainst computer crashes or data loss. If any mistake is made, you can easily roll back \nto a previous version. It is also possible to undo specific edits that too without losing \nthe work done in the meanwhile.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 4,
+      "chunk_index": 12
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p4_c13",
+    "text": "It is also possible to undo specific edits that too without losing \nthe work done in the meanwhile. It can be easily known when, why, and by whom any \npart of a file was edited. \n• Types of Version Control Systems : \n• Local Version Control Systems \n• Centralized Version Control Systems \n• Distributed Version Control Systems \n• Local Version Control Systems:  \n• A Local Version Control System (LVCS)  stores all project data and change history on a \nsingle, local computer. It is the simplest form of version control, primarily used by individual \ndevelopers for personal projects \n• Centralized Version Control Systems : Centralized version control systems contain just one \nrepository globally and every user need to commit for reflecting one’s changes in the \nrepository.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 4,
+      "chunk_index": 13
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p4_c14",
+    "text": "repository globally and every user need to commit for reflecting one’s changes in the \nrepository. It is possible for others to see your changes by updating. \n• Two things are required to make your changes visible to others which are: \n• You commit \n• They update \n \n \n• Distributed Version Control Systems:",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 4,
+      "chunk_index": 14
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p5_c15",
+    "text": "• Distributed version control systems contain multiple repositories. Each user has their \nown repository and working copy. Just committing your changes will not give others \naccess to your changes. This is because commit will reflect those changes in your local \nrepository and you need to push them in order to make them visible on the central \nrepository. Similarly, When you update, you do not get others’ changes unless you have \nfirst pulled those changes into your repository. \n• To make your changes visible to others, 4 things are required: \n– You commit \n– You push \n– They pull \n– They update \n• The most popular distributed version control systems are Git, and Mercurial. They help \nus overcome the problem of single point of failure.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 5,
+      "chunk_index": 15
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p5_c16",
+    "text": "trol systems are Git, and Mercurial. They help \nus overcome the problem of single point of failure. \n \n \n Branching and merging :  \n• Teams can create separate branches of code for different environments, making it easier \nto manage the migration process. \n• Branching and merging are key concepts in Git-based version control systems, and are \nwidely used in DevOps to manage the development of software. \n• Branching in Git allows developers to create a separate line of development for a new \nfeature or bug fix. This allows developers to make changes to the code without affecting \nthe main branch, and to collaborate with others on the same feature or bug fix. \n• Merging in Git is the process of integrating changes made in one branch into another \nbranch.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 5,
+      "chunk_index": 16
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p5_c17",
+    "text": "x. \n• Merging in Git is the process of integrating changes made in one branch into another \nbranch. In DevOps, merging is often used to integrate changes made in a feature branch \ninto the main branch, incorporating the changes into the codebase.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 5,
+      "chunk_index": 17
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p6_c18",
+    "text": "• Branching and merging provide several benefits in DevOps: \n• Improved collaboration: By allowing multiple developers to work on the same \ncodebase at the same time, branching and merging facilitate collaboration and \ncoordination among team members. \n• Improved code quality: By isolating changes made in a feature branch, branching and \nmerging make it easier to thoroughly review and test changes before they are integrated \ninto the main codebase, reducing the risk of introducing bugs or other issues. \n• Increased transparency: By tracking all changes made to the codebase, branching and \nmerging provide a clear audit trail of how code has evolved over time. \n• Overall, branching and merging are essential tools in the DevOps toolkit, helping to \nimprove collaboration, code quality, and tra",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 6,
+      "chunk_index": 18
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p6_c19",
+    "text": "are essential tools in the DevOps toolkit, helping to \nimprove collaboration, code quality, and transparency in the software development \nprocess. \n Rollback : In the event of a problem during a migration, teams can quickly revert to a previous \nversion of the code. \n• Rollback in DevOps refers to the process of reverting a change or returning to a \nprevious version of a system, application, or infrastructure component. Rollback is an \nimportant capability in DevOps, as it provides a way to quickly and efficiently revert \nchanges that have unintended consequences or cause problems in production. \nThere are several approaches to rollback in DevOps, including: \n• Version control : By using a version control system, such as Git, DevOps teams can \nrevert to a previous version of the code by",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 6,
+      "chunk_index": 19
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p6_c20",
+    "text": "version control system, such as Git, DevOps teams can \nrevert to a previous version of the code by checking out an earlier commit. \n• Infrastructure as code : By using infrastructure as code tools, such as Terraform or \nAnsible, DevOps teams can roll back changes to their infrastructure by re-applying an \nearlier version of the code. \n• Continuous delivery pipelines : DevOps teams can use continuous delivery pipelines \nto automate the rollback process, by automatically reverting changes to a previous \nversion of the code or infrastructure if tests fail or other problems are detected. \n• Snapshots : DevOps teams can use snapshots to quickly restore an earlier version of a \nsystem or infrastructure component.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 6,
+      "chunk_index": 20
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p6_c21",
+    "text": "s can use snapshots to quickly restore an earlier version of a \nsystem or infrastructure component. \n• Overall, rollback is an important capability in DevOps, providing a way to quickly \nrevert changes that have unintended consequences or cause problems in production. By \nusing a combination of version control, infrastructure as code, continuous delivery \npipelines, and snapshots, DevOps teams can ensure that their systems and applications \ncan be quickly and easily rolled back to a previous version if needed. \n Collaboration : SCM systems enable teams to collaborate on code migrations, with team \nmembers working on different aspects of the migration process simultaneously. \n• Collaboration is a key aspect of DevOps, as it helps to bring together development, \noperations, and other teams",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 6,
+      "chunk_index": 21
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p6_c22",
+    "text": "is a key aspect of DevOps, as it helps to bring together development, \noperations, and other teams to work together towards a common goal of delivering \nhigh-quality software quickly and efficiently.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 6,
+      "chunk_index": 22
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p7_c23",
+    "text": "• In DevOps, collaboration is facilitated by a range of tools and practices, including: \n• Version control system s: By using a version control system, such as Git, teams can \ncollaborate on code development, track changes to source code, and merge code \nchanges from multiple contributors. \n• Continuous integration and continuous deployment (CI/CD): By automating the \nbuild, test, and deployment of code, CI/CD pipelines help to streamline the \ndevelopment process and reduce the risk of introducing bugs or other issues into the \ncodebase. \n• Code review: By using code review tools, such as pull requests, teams can collaborate \non code development, share feedback, and ensure that changes are thoroughly reviewed \nand tested before they are integrated into the codebase.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 7,
+      "chunk_index": 23
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p7_c24",
+    "text": "sure that changes are thoroughly reviewed \nand tested before they are integrated into the codebase. \n• Issue tracking: By using issue tracking tools, such as JIRA or GitHub Issues, teams \ncan collaborate on resolving bugs, tracking progress, and managing the development of \nnew features. \n• Communication tools: By using communication tools, such as Slack or Microsoft \nTeams, teams can collaborate and coordinate their work, share information, and resolve \nproblems quickly and efficiently. \n Automation : \n Many SCM systems integrate with continuous integration and delivery (CI/CD) pipelines, \nenabling teams to automate the migration process. \n• In conclusion, SCM systems play a critical role in managing code migrations.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 7,
+      "chunk_index": 24
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p7_c25",
+    "text": "migration process. \n• In conclusion, SCM systems play a critical role in managing code migrations. They \nprovide a way to track code changes, collaborate on migrations, and automate the \nmigration process, enabling teams to deliver code quickly and reliably to production. \nOverall, collaboration is a critical component of DevOps, helping teams to work \ntogether effectively and efficiently to deliver high-quality software. By using a range \nof tools and practices to facilitate collaboration, DevOps teams can improve the \ntransparency, speed, and quality of their software development processes \nWhat is Version Control  \n• version control is a system that tracks changes made to files over time.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 7,
+      "chunk_index": 25
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p7_c26",
+    "text": "hat is Version Control  \n• version control is a system that tracks changes made to files over time. It allows \ndevelopers to: \n• Save and track changes:  Every modification made to the codebase is recorded. \n• Revert to previous versions:  If something breaks or a feature doesn’t work as \nexpected, you can revert to a stable version. \n• Collaborate:  Multiple developers can work on the same project without overwriting \neach other’s work. \n• Branching and Merging:  Developers can create branches for different features, work \non them independently, and merge them back to the main codebase when ready.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 7,
+      "chunk_index": 26
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p8_c27",
+    "text": "GIT:        Global Information Tracker (GIT)   \n \n• Global Information Tracker (GIT)  is a distributed version control system that enables \nprogrammers to keep track of changes made to their codebase across time.  \n• Developers may work together on projects and effectively manage their source code \nusing GIT.  \n• Even for huge and complicated projects, GIT is designed to be quick, effective, and \nscalable. \n• Git is a popular version control system. \n• It was created by Linus Torvalds in 2005, and has been maintained by Junio Hamano \nsince then. \n• It is used for: \n• Tracking code changes \n• Tracking who made changes \n• Coding collaboration \n \nKey Git Concepts  \n• Repository:  A folder where Git tracks your project and its history.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 8,
+      "chunk_index": 27
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p8_c28",
+    "text": "ration \n \nKey Git Concepts  \n• Repository:  A folder where Git tracks your project and its history. \n• Clone: Make a copy of a remote repository on your computer. \n• Stage: Tell Git which changes you want to save next. \n• Commit:  Save a snapshot of your staged changes. \n• Branch: Work on different versions or features at the same time. \n• Merge: Combine changes from different branches. \n• Pull: Get the latest changes from a remote repository. \n• Push: Send your changes to a remote repository. \n \nGlobal Information Tracker Architecture and Components \n• Developers may work on the codebase locally without a central server thanks to the \ndistributed version control system that forms the foundation of Global Information \nTracker's (GIT) design.  \nThe core components of GIT include",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 8,
+      "chunk_index": 28
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p9_c29",
+    "text": "• Working Directory  Developers work on a local copy of the codebase in the working \ndirectory. It is the location where programmers add new files and modify the codebase. \n• Index Between the working directory and the repository, the index serves as a staging \narea. Developers may examine and choose which changes to commit to the repository \nthere. \n• Branches  Using branches, distinct versions of the codebase that can be worked on \nseparately, developers may construct new codebases using GIT. When new features or \nbug fixes are finished, developers may build new branches and then merge them back \ninto the main branch. \n• Commits  The codebase is captured in a commit at a certain moment. Each commit \nencapsulates a set of modifications made to the codebase and is accompanied by a \ncommit",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 9,
+      "chunk_index": 29
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p9_c30",
+    "text": "ch commit \nencapsulates a set of modifications made to the codebase and is accompanied by a \ncommit statement outlining those modifications. \n• Remote repository  A duplicate of the repository kept on a centralised server serves as \nthe remote repository. Developers may extract changes made by other developers from \nthe remote repository and submit their own modifications to the remote repository. \n• Client Developers communicate with GIT via the client interface. GIT has a wide range \nof clients, including graphical user interfaces and command-line tools. \nGit Installation  \nYou can download Git for free from git-scm.com . \n Windows:  Download and run the installer. \nClick \"Next\" to accept the recommended settings. \nThis will install Git and Git Bash.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 9,
+      "chunk_index": 30
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p9_c31",
+    "text": "e installer. \nClick \"Next\" to accept the recommended settings. \nThis will install Git and Git Bash. \n macOS: If you use Homebrew, open Terminal and type brew install git. \nOr, download the .dmg file and drag Git to your Applications folder. \n Linux: Open your terminal and use your package manager. \nFor example, on Ubuntu: sudo apt-get install git \nAfter installation, you will be able to use Git from your terminal or command prompt . \nGit Bash \n• Git Bash is a terminal for Windows that lets you use Git commands. \n• After installing Git, you can find Git Bash in your Start menu. \n• You can use Git Bash just like the Command Prompt, but with extra Unix commands \n(like ls and pwd). \nExample: Open Git Bash",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 9,
+      "chunk_index": 31
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p10_c32",
+    "text": "Click Start, type \"Git Bash\", and open the app.  \nExample:  \nFirst Command in Git Bash  \n[user@localhost]$    ls \nDesktop  Documents  Downloads  Pictures  \n• This command lists the files in your current folder.  \nVerifying Your Installation  \n• After installing, check that Git works by opening your terminal (or Git Bash on \nWindows) and running:  \nExample: Check Git Version  \n• git - -version  \n----   git version 2.43.0.windows.1  \n• If Git is installed, you will see something like  git version X.Y.Z  \n• If you see an error, try closing and reopening your terminal, or check that Git is in your \nPATH. \nDefault Editor  \n• During installation, Git asks you to pick a default text editor.  \n• This is the program that will open when you need to write messages (like for commits).",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 10,
+      "chunk_index": 32
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p11_c33",
+    "text": "Example: Set VS Code as Default Editor \n     git config --global core.editor \"code --wait\" \n• If you're not sure, just pick the default (Notepad on Windows). You can always change \nthis later. \nExample:  Set Notepad as Default Editor \n• git config --global core.editor \"notepad\" \nPATH Environment \n• Choosing to add Git to your PATH means you can use Git commands in any terminal \nwindow. \n• This is highly recommended for most users to do this during installation. \n• If you skip this, you'll only be able to use Git in Git Bash (on Windows) or Terminal \n(on macOS and Linux). \nExample: Check if Git is in PATH \ngit --version \n• git version 2.43.0.windows.1 \n• If you see an error, you need to add Git to your PATH.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 11,
+      "chunk_index": 33
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p11_c34",
+    "text": "--version \n• git version 2.43.0.windows.1 \n• If you see an error, you need to add Git to your PATH. \n• How to Add Git to PATH after Installation \n• Windows:  \n• If you missed the option during installation, search for \"Environment \nVariables\" in the Start menu and open it. \n• Click \"Environment Variables...\" and find the \"Path\" variable under \n\"System variables\". \n• Click \"Edit\", then \"New\", and add the path to your \nGit bin and cmd folders \n(e.g., C:\\Program Files\\Git\\bin and C:\\Program Files\\Git\\cmd). \n• Click OK to save. Restart your terminal. \nNOTE:  \n• After adding Git to your PATH, open a new terminal window and run git --version to \ncheck that it works everywhere. \nCommon Installation Issues  \n \"git is not recognized as an internal or external command\"  \nSolution: Git is not in you",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 11,
+      "chunk_index": 34
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p11_c35",
+    "text": "Issues  \n \"git is not recognized as an internal or external command\"  \nSolution: Git is not in your system's PATH. Make sure you installed Git and restart \nyour terminal.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 11,
+      "chunk_index": 35
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p12_c36",
+    "text": "If needed, add Git's bin folder (usually C:\\Program Files\\Git\\bin) to your PATH. \nIf it still doesn't work, try restarting your computer. \n Permission errors (\"Permission denied\")  \nSolution: On Windows, run Git Bash or your terminal as administrator. \nOn macOS/Linux, use sudo if necessary. \n SSL or HTTPS errors when cloning/pushing  \nSolution: Check your internet connection. \nMake sure your Git version is up to date. \n Wrong version of Git  \nSolution: Check your installed version with git --version. \nDownload the latest version from git-scm.com  if needed. \n \nKey Features of Git  \n Git has many powerful features that make it an indispensable tool for version control \nand collaborative software development.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 12,
+      "chunk_index": 36
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p12_c37",
+    "text": "res that make it an indispensable tool for version control \nand collaborative software development. Here are some key features of Git: \n Distributed:  Git is a distributed version control system that enables developers to work \non a codebase without needing to be connected to a central server. This allows for a \nmore flexible and decentralized workflow, as developers can work independently and \nmerge their changes later. \n Branching and merging:  Git enables developers to create and manage branches of a \ncodebase, which allows for parallel development and experimentation. Git also \nprovides tools for merging branches back into the main codebase, ensuring that changes \nare integrated smoothly.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 12,
+      "chunk_index": 37
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p12_c38",
+    "text": "s for merging branches back into the main codebase, ensuring that changes \nare integrated smoothly. \n History tracking:  Git maintains a detailed history of all changes made to a codebase, \nenabling developers to track the evolution of the codebase over time. This history can \nalso be used to revert changes or to identify the source of bugs. \n Staging: Git provides a staging area, also known as the index, where changes can be \nreviewed and prepared for committing to the codebase. This enables developers to \ncarefully review and selectively commit changes, rather than committing all changes at \nonce. \n Speed: Git is designed to be fast, even with large repositories. This is achieved through \nthe use of efficient data structures and algorithms.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 12,
+      "chunk_index": 38
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p12_c39",
+    "text": "large repositories. This is achieved through \nthe use of efficient data structures and algorithms. \n Security:  Git uses cryptographic hashes to ensure the integrity of the codebase. This \nmeans that any tampering with the code will be immediately detected. \n Open Source:  Git is an open-source project, which means that anyone can contribute \nto its development. This has led to a large community of users and contributors who \nprovide support and contribute new features. \n \nGit Workflow \n \n• Git Workflow  refers to the structured way a team uses Git to develop software—how \nbranches are created, how code is committed, reviewed, merged, and released. A good \nworkflow reduces conflicts, improves collaboration, and keeps code stable.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 12,
+      "chunk_index": 39
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p12_c40",
+    "text": "d, and released. A good \nworkflow reduces conflicts, improves collaboration, and keeps code stable. \n• Git has a specific workflow that developers should follow to ensure that changes are \nproperly tracked and merged.  \n \nHere are the steps in the Git workflow:",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 12,
+      "chunk_index": 40
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p13_c41",
+    "text": "• Create a new branch : Before making any changes, create a new branch to work on. \nThis keeps the changes separate from the main codebase. \n• Make changes : Make changes to the code in the branch, using the appropriate \ncommands to add and commit changes. \n• Merge changes : Once the changes are ready, merge the branch back into the main \ncodebase using the appropriate commands. \n• Resolve conflicts : If there are any conflicts between the changes in the branch and the \nmain codebase, resolve them manually. \n• Push changes : Finally, push the changes to the remote repository to share them with \nother developers. \n• A typical Git workflow starts by “cloning” a remote repository to your local machine.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 13,
+      "chunk_index": 41
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p13_c42",
+    "text": "evelopers. \n• A typical Git workflow starts by “cloning” a remote repository to your local machine.  \n• After cloning, you may create a new branch to work on a feature or fix, make \nmodifications, and commit those changes locally.  \n• Once your work is ready, you “push” the branch to the remote and open a pull request \nfor review. After approval, merge changes into the main branch.  \n• Throughout the process, you regularly “pull” updates to keep your local repository in \nsync with the remote. \n \nThe Git workflow is divided into three states: \n \n• Working directory - Modify files in your working directory \n• Staging area (Index) - Stage the files and add snapshots of them to your staging area \n• Git directory (Repository) - Perform a commit that stores the snapshots permanently \nto your Git",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 13,
+      "chunk_index": 42
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p13_c43",
+    "text": "• Git directory (Repository) - Perform a commit that stores the snapshots permanently \nto your Git directory. Checkout any existing version, make changes, stage them and \ncommit. \n \nWorkflow Diagram  \n• [Working Directory] --git add--> [Staging Area] --git commit--> [Repository] \n•",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 13,
+      "chunk_index": 43
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p14_c44",
+    "text": "Git workflow \n \n \nWorking with Git  \n• Initialize Git on a folder, making it a Repository  \n• Git now creates a hidden folder to keep track of changes in that folder \n• When a file is changed, added or deleted, it is considered modified  \n• You select the modified files you want to Stage \n• The Staged files are Committed , which prompts Git to store a permanent  snapshot \nof the files \n• Git allows you to see the full history of every commit. \n• You can revert back to any previous commit. \n• Git does not store a separate copy of every file in every commit, but keeps track of \nchanges made in each commit! \n• Git makes teamwork seamless by allowing multiple developers to work on the same \ncodebase",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 14,
+      "chunk_index": 44
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p15_c45",
+    "text": "Working with remote repository \n \nBy using Git repositories, developers can track changes, collaborate with others, and maintain \na history of their project’s development.  \n \nTypes of Repository:  \n1. Local repositories  reside on the computers of team members.  \n2. Remote repositories  are hosted on a server that is accessible for all team members \n- most likely on the internet or on a local network. \n3. Git provides tools to perform work on these repositories according to the needs of the user. \nThis workflow of performing modifications to a Repository is referred to as the Working \nTree \n4. Bare repositories:  \n• A bare repository is a remote repository that can interact with other repositories but there is \nno operation performed on this repository.This is used to store all the change",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 15,
+      "chunk_index": 45
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p15_c46",
+    "text": "itories but there is \nno operation performed on this repository.This is used to store all the changes, commits, \nrefs, etc. that are being performed on the repository. It is usually a hidden directory.  \n• A typical Git workflow starts by “cloning” a remote repository to your local machine.  \n• This cloning process can be done by the use of a predefined git command \n \n  $ git clone \n \n• This will create an exact copy of the existing Git repository with a complete history of all \nthe previously cloned repositories. Users can perform whatever actions on the local copy \nof the repository and can discard those changes without making any change in the original \nrepository.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 15,
+      "chunk_index": 46
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p16_c47",
+    "text": "Adding a Remote Repository to Local Repository  \n• A user can also work on Remote repositories by adding them to the local repositories. \nThis will make the fetching and push process much easier than doing the same from \nthe central repository.  \n• A default remote repository named  origin gets created when the cloning process is \ndone by the use of clone command. This remote 'origin' gets linked to the cloned \nrepository.  \n• Here, it can be seen that there is only one repository named origin which is the default \nrepository.  \n• To push content to this repository, the  git push command is used. It will by default \npush the content into the  origin remote.  \n \nTo add a remote repository with the local repository,  $ git remote add  command is \nused.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 16,
+      "chunk_index": 47
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p16_c48",
+    "text": "ote.  \n \nTo add a remote repository with the local repository,  $ git remote add  command is \nused. The file name and path are to be passed to this command as an argument.  \n•      $ git remote add   \n \n \nThis will add the remote repository at the given path with the local repository  \n \n \n \nHere, it can be seen that a new repository named new_remote has been added with the \nexisting remotes.   \n \nRenaming a Remote Repository  \n• Remote repositories can be renamed whenever there is a need. This can be done with \na Git command termed as  rename. \n$ git remote rename  \n \n \n \nNote:The default remote repository 'origin' gets created only when a repository is cloned but \nnot when a repository is created with the use of git init command.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 16,
+      "chunk_index": 48
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p17_c49",
+    "text": "Pushing changes to a remote repository  \n• After the user is done with the modifications in the Local repository, there is a need to \npush these changes in the remote repository. This can be done with the git \npush command.  \n• Users can define which branch is to be pushed into the repository by passing its name \nas an argument. By default, the data will be pushed from the current branch into the \nsame branch of the remote repository. \n \n \n \nPull or Fetch from a Remote Repository  \n• Pulling or Fetching of data from a central repository is done to update the \ncollaborator's local copy of the repository. This helps to replace the older version with \nthe latest one. This process is done by the use of a Git command termed as git \npull or git fetch.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 17,
+      "chunk_index": 49
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p17_c50",
+    "text": "the latest one. This process is done by the use of a Git command termed as git \npull or git fetch. \n \n \n \nThe only difference between a fetch command and a pull command is that the fetch command \nonly updates the remote branches and not the local branch, while pull command updates both \nthe local and remote repositories. \n \n \nBest Practices for Working with Git Repositories  \n• Write Clear Commit Messages  \n• Clear and descriptive commit messages help you and your team understand the \npurpose and context of each change. \n• Use Branches Strategically  \n• Use branches to isolate work on different features, fixes, or experiments. This \napproach keeps your main branch stable and reduces the risk of conflicts.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 17,
+      "chunk_index": 50
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p17_c51",
+    "text": "es, or experiments. This \napproach keeps your main branch stable and reduces the risk of conflicts. \n• Regularly Push and Pull Changes  \n• Regularly pushing and pulling changes ensures that your local repository is \nsynchronized with the remote repository, facilitating smooth collaboration. \n• Review Changes Before Committing  \n• Use git status and git diff to review your changes before committing them. This \npractice helps catch errors and unintended changes early.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 17,
+      "chunk_index": 51
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p18_c52",
+    "text": "Git commands  \n• Git commands are a cornerstone of DevOps, facilitating version control, collaboration, \nand the automation of CI/CD pipelines. They allow development and operations teams \nto manage code, infrastructure as code (IaC), and configurations effectively.  \n \nEssential GitHub Commands  \n \n1. git init  \n• 뮂뮀뮁뮃 Description:  Initializes a new Git repository in the current directory. \n2. git clone [url]  \n• 뮂뮀뮁뮃 Description:  Clones a repository into a new directory. \n3. git add [file]  \n• 뮂뮀뮁뮃 Description:  Adds a file or changes in a file to the staging area. \n4. git commit -m \"[message]\"  \n• 뮂뮀뮁뮃 Description:  Records changes to the repository with a descriptive message. \n5. git push  \n• 뮂뮀뮁뮃 Description:  Uploads local repository content to a remote repository. \n6.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 18,
+      "chunk_index": 52
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p18_c53",
+    "text": "e. \n5. git push  \n• 뮂뮀뮁뮃 Description:  Uploads local repository content to a remote repository. \n6. git pull  \n• 뮂뮀뮁뮃 Description:  Fetches changes from the remote repository and merges them into \nthe local branch. \n7. git status  \n• 뮂뮀뮁뮃 Description:  Displays the status of the working directory and staging area. \n8. git branch  \n• 뮂뮀뮁뮃 Description:  Lists all local branches in the current repository. \n9. git checkout [branch]  \n• 뮂뮀뮁뮃 Description:  Switches to the specified branch. \n10. git merge [branch]  \n• 뮂뮀뮁뮃 Description:  Merges the specified branch's history into the current branch. \n11. git remote -v  \n• 뮂뮀뮁뮃 Description:  Lists the remote repositories along with their URLs. \n12. git log  \n• 뮂뮀뮁뮃 Description:  Displays commit logs. \n13.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 18,
+      "chunk_index": 53
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p18_c54",
+    "text": "repositories along with their URLs. \n12. git log  \n• 뮂뮀뮁뮃 Description:  Displays commit logs. \n13. git reset [file]  \n• 뮂뮀뮁뮃 Description:  Unstages the file, but preserves its contents. \n14. git rm [file]  \n• 뮂뮀뮁뮃 Description:  Deletes the file from the working directory and stages the deletion. \n15. git stash  \n• 뮂뮀뮁뮃 Description:  Temporarily shelves (or stashes) changes that haven't been \ncommitted. \n16. git tag [tagname]  \n• 뮂뮀뮁뮃 Description:  Creates a lightweight tag pointing to the current commit. \n17. git fetch [remote]  \n• 뮂뮀뮁뮃 Description:  Downloads objects and refs from another repository.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 18,
+      "chunk_index": 54
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p19_c55",
+    "text": "18. git merge --abort  \n• 뮂뮀뮁뮃 Description:  Aborts the current conflict resolution process, and tries to \nreconstruct the pre-merge state. \n19. git rebase [branch]  \n• 뮂뮀뮁뮃 Description:  Reapplies commits on top of another base tip, often used to \nintegrate changes from one branch onto another cleanly. \n20. git config --global user.name \"[name]\" and \n      git config --global user.email \"[email]\" \n• 뮂뮀뮁뮃 Description:  Sets the name and email to be used with your commits. \n21. git diff \n• 뮂뮀뮁뮃 Description:  Shows changes between commits, commit and working tree, etc. \n22. git remote add [name] [url]  \n• 뮂뮀뮁뮃 Description:  Adds a new remote repository. \n23. git remote remove [name]  \n• 뮂뮀뮁뮃 Description:  Removes a remote repository. \n24.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 19,
+      "chunk_index": 55
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p19_c56",
+    "text": "repository. \n23. git remote remove [name]  \n• 뮂뮀뮁뮃 Description:  Removes a remote repository. \n24. git checkout -b [branch]  \n• 뮂뮀뮁뮃 Description:  Creates a new branch and switches to it. \n25. git branch -d [branch]  \n• 뮂뮀뮁뮃 Description:  Deletes the specified branch. \n26. git push --tags  \n• 뮂뮀뮁뮃 Description:  Pushes all tags to the remote repository. \n27. git cherry-pick [commit]  \n• 뮂뮀뮁뮃 Description:  Picks a commit from another branch and applies it to the current \nbranch. \n28. git fetch --prune  \n• 뮂뮀뮁뮃 Description:  Prunes remote tracking branches no longer on the remote. \n29. git clean -df  \n• 뮂뮀뮁뮃 Description:  Removes untracked files and directories from the working directory. \n30. git submodule update --init --recursive  \n• 뮂뮀뮁뮃 Description:  Initializes and updates submodules r",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 19,
+      "chunk_index": 56
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p19_c57",
+    "text": "git submodule update --init --recursive  \n• 뮂뮀뮁뮃 Description:  Initializes and updates submodules recursively. \n \n \nIntroduction to Git Branch \n \n• A Git branch is like a separate workspace where you can work on a new changes \nwithout disturbing the main project. The primary code is usually stored in main or \nmaster branch. When you are done with your work on the branch, you can merge your \nchanges back into the main project. \n \nBranches make it easy to: \n \n• Manage different tasks or features independently \n• Test changes without affecting live code \n• Collaborate with others efficiently",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 19,
+      "chunk_index": 57
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p20_c58",
+    "text": "How Git Branches Work?  \n• Git branches allow you to manage different tasks or features in isolation without \naffecting the main project.  \n• Main Branch : This is the primary branch where the stable and production-ready code \nresides. It is the base version of the project that is always in a deployable state. \n• Creating a Feature Branch : When you want to work on a new feature or a bug fix, \nyou create a new branch. This branch serves as a workspace for the new changes, and \nit doesn't affect the main branch. \n• Making Commits : As you develop, you make changes and record them as commits. \nEach commit captures a snapshot of your work, keeping a history of changes on your \nfeature branch. \n• Merging: Once you are satisfied with your work in the feature branch, you merge it \nback into the",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 20,
+      "chunk_index": 58
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p20_c59",
+    "text": "• Merging: Once you are satisfied with your work in the feature branch, you merge it \nback into the main branch. This integrates your changes into the stable version of the \nproject, making them part of the overall codebase \n \nTypes of Branches in Git  \n• Git uses different types of branches to keep things organized and allow you to work \non different tasks without disturbing the main project. Here are the most common \ntypes of branches you will work with: \n• Main (or Master) Branch : This is the main branch where the final stable code is \nstored. It should always be production-ready. \n• Feature Branch : This branch is created to work on a new feature. Once done, it is \nmerged back into the main or develop branch.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 20,
+      "chunk_index": 59
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p20_c60",
+    "text": "is created to work on a new feature. Once done, it is \nmerged back into the main or develop branch. \n• Develop Branch : It is used to combine all new features before adding them to the \nmain branch. It helps in testing and development. \n• Hotfix Branch : Created to quickly fix urgent issues in production. After fixing, it is \nmerged back into the main branch. \n• Release Branch : Used to prepare for a new version release. Only final testing and \nsmall fixes are done here before merging into main. \n• Bugfix Branch : Created to fix specific bugs in the code. Once fixed, it is merged into \nthe develop or main branch. \n \nBasic Git Branching Commands \n \n1. git branch  \n• Lists all local branches  or creates a new branch when used with a name means it \ndisplays a list of all local branches or cre",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 20,
+      "chunk_index": 60
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p20_c61",
+    "text": "or creates a new branch when used with a name means it \ndisplays a list of all local branches or creates a new branch if a name is specified. \n2. git branch <branch-name>  \n• Creates a new branch  with the specified name without switching to it, allowing you to \nstay on your current branch. \n3. git checkout <branch-name>  \n• Switches to an existing branch  in the repository, allowing you to continue working \nfrom where it was last updated. \n4. git checkout -b <branch-name>  \n• Creates a new branch with the specified name and immediately switches to it, \nallowing you to start working on it right away. \n5. git switch <branch-name>  \n• A modern alternative to the checkout command, primarily used for switching \nbranches more efficiently and intuitively. \n6. git switch -c <branch-name>",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 20,
+      "chunk_index": 61
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p21_c62",
+    "text": "• Creates a new branch with the specified name and switches to it immediately, \nallowing you to start making changes right away. \n7. git rebase <branch-name>  \n• Puts your changes on top of another branch rebases all the changes in the feature \nbranch are merged at the end of the main branch. \n8. git branch -d <branch-name>  \n• Deletes the specified branch, but only if it has been fully merged into its \nupstream branch, ensuring no unmerged changes are lost. \n9. git branch -D <branch-name>  \n• Forcefully deletes the  specified branch , even if it contains unmerged changes or has \nnot been fully updated, potentially leading to data loss. \n \nGIT Branching with an Example \n \n Create a new branch  \ngit branch feature-login \n Switch to a branch  \ngit checkout feature-login \nor   git switch fe",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 21,
+      "chunk_index": 62
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p21_c63",
+    "text": "ch  \ngit branch feature-login \n Switch to a branch  \ngit checkout feature-login \nor   git switch feature-login \n Create and switch at once  \ngit switch -c feature-login \n See all branches  \ngit branch \n Merging branches  \n   When your work is done, you merge it back into main. \n git switch main \n git merge feature-login \nThis combines the branch’s commits into main. \n Deleting a branch  \n• After merging: \n• git branch -d feature-login \n \n \nGIT staging \n• Git, the staging area (also called the index) is an intermediate space where changes \nare gathered before they are committed. Think of it as a draft board: you can organize \nand review what changes you want to include in the next commit. \n \nThe staging area allows you to: \n• Selectively choose changes to commit.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 21,
+      "chunk_index": 63
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p21_c64",
+    "text": "ude in the next commit. \n \nThe staging area allows you to: \n• Selectively choose changes to commit. \n• Break down large changes into smaller, logical commits. \n• Review your work before finalizing it in the repository. \n \nWhat is the Staging Environment? \n• The staging environment  (or staging area ) is like a waiting room for your changes. \n• You use it to tell Git exactly which files you want to include in your next commit. \n• This gives you control over what goes into your project history.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 21,
+      "chunk_index": 64
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p22_c65",
+    "text": "Working Directory : Contains your local files and changes (untracked or modified). \ngit add: Moves selected changes from Working Directory to Staging Area for preparation. \nStaging Area : Holds files ready to be committed (also called index). \ngit commit : Saves the staged changes as a snapshot to the Repository. \nRepository : Stores the full history of committed changes (local Git repo) \nSome key commands for staging: \n• git add <file> - Stage a file \n• git add --all or git add -A - Stage all changes \n• git status - See what is staged \n• git restore --staged <file> - Unstage a file \n \nBasic Staging Commands \n \n1. Staging All Changes \n \n• To stage all modified files in your working directory, use: \ngit add .",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 22,
+      "chunk_index": 65
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p22_c66",
+    "text": "1. Staging All Changes \n \n• To stage all modified files in your working directory, use: \ngit add . \n• Alternatively, you can use: \ngit add -A \n• This adds all changes, including new, modified, and deleted files. \n \n2. Staging Changes in a File \n \nLet’s say we edit a.txt and run: \ngit status \nChanges appearing in green indicate the file is staged but not yet committed. \nChanges appearing in red are not staged yet. \n• Example: \n• You write \"hello\" in a.txt and stage it using git add .. \n• Then you add \"bhailogs\" but don’t stage it.  \n• Running git status shows \"bhailogs\" in red, indicating unstaged changes. \n \n3. Unstage a File  \n• To remove a file from the staging area, use: \ngit reset file_name",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 22,
+      "chunk_index": 66
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p23_c67",
+    "text": "Example: \n• You staged b.txt but now want to unstage it: \ngit reset b.txt \n• The file remains in your working directory but is removed from staging. \n4. Staging Changes by Hunk  \n• Sometimes you want to stage only parts of a file.  \n• Git allows hunk-level staging : \ngit add -p \n• This opens an interactive prompt for each hunk (block of changes) in the file: \n4. Interactive Add  \n• Git also provides an interactive staging interface: \ngit add -i \n• This interface breaks down the output into staged and unstaged  changes.  \nYou can perform various actions: \n• status: Shows the current state of files. \n• update: Stage modified files. \n• revert: Revert changes back to HEAD. \n• add untracked : Stage untracked files. \n• patch: Stage individual hunks interactively.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 23,
+      "chunk_index": 67
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p23_c68",
+    "text": "to HEAD. \n• add untracked : Stage untracked files. \n• patch: Stage individual hunks interactively. \n• diff: Shows changes to be committed. \n• quit: Exit the interactive interface. \n• help: Displays help for interactive commands \n \nGit Collaboration  \n• Git collaboration refers to the process through which multiple developers work \ntogether on the same project  using Git as a distributed version control system. It \nfocuses on how developers share code, synchronize work, coordinate changes, and \nmaintain a stable project history while working in parallel. \n \n1. Concept of Distributed Version Control \n \nUnlike centralized systems, Git is distributed , meaning every developer has: \n• A complete copy of the repository \n• Full project history \n• Ability to work offline \n• This design supports:",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 23,
+      "chunk_index": 68
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p23_c69",
+    "text": "copy of the repository \n• Full project history \n• Ability to work offline \n• This design supports: \n• Independence of developers \n• Reduced dependency on a central server \n• Faster operations \n• Better reliability \n \n2. Remote Repositories in Collaboration \n \nCollaboration happens through remote repositories  hosted on: \n• GitHub \n• GitLab \n• Bitbucket \nThe remote repository acts as a shared integration point  where all contributors push their \nchanges and pull others’ updates.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 23,
+      "chunk_index": 69
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p24_c70",
+    "text": "• Key actions include: \n• Clone: To download the repository \n• Push: To upload changes \n• Pull: To bring latest changes \n• Fetch: To retrieve changes without merging \n \n3. Branching as a Collaboration Strategy \n \nBranches allow multiple developers to work independently on different tasks  without \ndisturbing the main code. \nTypes of branches include: \n• main/master → stable production code \n• feature branches → new enhancements \n• bugfix branches → error corrections \n• release branches → preparing new versions \nBranches promote: \n• Parallel development \n• Experimentation without risk \n• Controlled integration \n \n4, Collaboration Workflows \n \nDifferent teams adopt structured collaboration workflows, such as: \n✔ Git Flow  \n• Uses multiple branches: \n• develop \n• feature \n• release \n• Hotfix",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 24,
+      "chunk_index": 70
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p24_c71",
+    "text": "kflows, such as: \n✔ Git Flow  \n• Uses multiple branches: \n• develop \n• feature \n• release \n• Hotfix \n✔ Feature Branch Workflow  \n• Every feature is developed on a separate branch and merged through pull requests. \n✔ Forking Workflow  \n• Common in open-source projects: \n• Contributor forks repository \n• Makes changes \n• Submits pull request to original repo \n• These workflows provide discipline, structure, and governance  to collaboration. \n•  \n5. Synchronization and Integration  \nSince multiple developers may change the same files: \n• Synchronization ensures everyone works on updated code. \n• Integration merges individual contributions into a unified codebase. \n• Merging techniques include: \n• Fast-forward merge \n• Three-way merge \n• Squash merge \n• Rebase",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 24,
+      "chunk_index": 71
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p25_c72",
+    "text": "꾆 6. Handling Merge Conflicts  \nConflicts occur when: \n• Two contributors modify the same line \n• One deletes a file, another edits it \n• Overlapping structural changes happen \n• Conflict resolution requires: \n• Manual comparison \n• Decision-making \n• Consolidation of final version \n• This teaches collaborative responsibility and communication . \n \n7. Pull Requests / Merge Requests \n \nPull Requests (PRs) or Merge Requests (MRs) are collaboration tools supporting: \n• Code review \n• Discussion \n• Quality assurance \n• Approval workflows \n• They ensure: \n• Better code quality \n• Knowledge sharing \n• Accountability \n \n 8. Access Control and Permissions  \n \nCollaboration requires security: \n• Owners \n• Maintainers \n• Contributors \n• Reviewers \n• Permissions prevent unauthorized modifications and",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 25,
+      "chunk_index": 72
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p25_c73",
+    "text": "rs \n• Maintainers \n• Contributors \n• Reviewers \n• Permissions prevent unauthorized modifications and maintain project integrity. \n \n9. Documentation and Communication \nEffective collaboration relies on: \n• Commit messages \n• README files \n• Contribution guidelines \n• Issue tracking \n• These help in clarity, coordination, and long-term maintainability. \n \n꾆10. Role in Modern Software Development \nGit collaboration is essential because it: \n✔ Enables team-based development \n✔ Supports distributed teams globally \n✔ Maintains project history and traceability \n✔ Integrates with CI/CD and DevOps pipelines \n✔ Improves productivity and code reliability",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 25,
+      "chunk_index": 73
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p26_c74",
+    "text": "Git collaboration is the structured process of coordinating multiple developers  working on \nshared code using Git’s features such as remote repositories, branching, merging, \nsynchronization, conflict resolution, permissions, and review workflows. It ensures efficient \nteamwork, maintains code quality, and supports scalable software development in academic, \nprofessional, and open-source environments. \nWhy Git?  \n• Over 70% of developers use Git! \n• Developers can work together from anywhere in the world. \n• Developers can see the full history of the project. \nDevelopers can revert to earlier versions of a project \n \nWhat is Unit Testing?  \n• Unit Testing:  refers to the practice of testing the smallest parts of an application, known \nas \"units,\" in isolation from the rest of the system.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 26,
+      "chunk_index": 74
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p26_c75",
+    "text": "the smallest parts of an application, known \nas \"units,\" in isolation from the rest of the system. In this context, a \"unit\" is typically \na single method or function. Unit testing is essential because it helps detect bugs early \nin the development process, ensuring that each part of the code behaves as intended \nbefore it integrates with other components. \nWhat is JUnit?  \n• JUnit is a framework designed to facilitate unit testing in Java. It allows developers to \nwrite test cases for individual functionalities in their code and run these tests to check \nif the actual outcomes match the expected results. When tests fail, JUnit provides \ndetailed feedback, making it easier for developers to debug their code.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 26,
+      "chunk_index": 75
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p26_c76",
+    "text": "tests fail, JUnit provides \ndetailed feedback, making it easier for developers to debug their code. \nWhy JUnit?  \n• Automation : JUnit supports automated testing, allowing developers to quickly verify \nthat recent changes haven’t disrupted existing functionality. JUnit tests can be \nintegrated into build tools like Maven or Gradle and CI/CD pipelines. \n• Early Bug Detection : Unit tests help catch bugs early in the development process, \nreducing the likelihood of introducing new errors as code evolves. \n• Maintainability : JUnit ensures that changes, bug fixes, or new features don’t \ninadvertently break other parts of the system. This helps maintain the overall quality of \nthe codebase. \n• Ease of Use : With simple annotations and methods, JUnit is easy to set up and use, \nmaking it access",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 26,
+      "chunk_index": 76
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p26_c77",
+    "text": "ase of Use : With simple annotations and methods, JUnit is easy to set up and use, \nmaking it accessible even for developers who are new to testing. \n \nBasic Concepts in Junit \n \n1. Test Case : A test case is a single unit test written to check a specific piece of code. In \nJUnit, a test case is typically a method within a class. \n2. Annotations : \n@Test: Marks a method as a test case. \n@Before: Executes the code before each test method. \n@After: Executes the code after each test method. \n@BeforeClass and @AfterClass: Executed once before and after all tests in a class, used \nfor setup and cleanup. \n3. Assertions: JUnit provides several assertions like assertEquals(), assertTrue(), \nand assertNotNull() to verify that the expected results match the actual results.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 26,
+      "chunk_index": 77
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p27_c78",
+    "text": "The Unit Testing Life Cycle \n \n• Review the code written after you implement your test. \n• Refactor the test and make suitable changes to the code based on the insights you \nreceived about what’s happening with it. \n• Execute the test with suitable input values and compare the actual results with the \nexpected ones. \n• Fix any bugs detected during the testing process. This helps you prepare code that’s as \nclean as possible before you send it into production.  \n• Re-execute your tests to verify the results after you’ve made the changes. This helps \nyou keep track of everything you have done and ensure that the changes haven’t led to \nregressions in the existing functionality. \n \n \n \nTop Tools for Unit Testing  \n1. Junit \n2.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 27,
+      "chunk_index": 78
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p27_c79",
+    "text": "led to \nregressions in the existing functionality. \n \n \n \nTop Tools for Unit Testing  \n1. Junit \n2. NUnit \nJUnit is a unit testing framework for Java applications, supporting test-driven development \nand efficient test case management. \nKey Features : \n• Supports annotations and assertions for simple test cases. \n• Offers parameterized tests for multiple inputs. \nIntegrates with popular Java IDEs for seamless testing. \nPros: \n• Lightweight and widely used in Java environments. \n• Easy to integrate into Java development workflows.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 27,
+      "chunk_index": 79
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p28_c80",
+    "text": "Cons: \n• Limited support for advanced mocking compared to other frameworks like Mockito. \n• More complex test setups might require additional dependencies or configurations. \n• Asynchronous testing support is limited in comparison to some newer frameworks. \n \n2. NUnit \n• NUnit is a flexible unit testing framework for .NET languages, providing parallel \nexecution and powerful assertions. \nKey Features : \n• Supports multiple assertions and test runners. \n• Runs tests in parallel, enhancing performance. \n• Works seamlessly with .NET platforms. \nPros: \n• Cross-platform compatibility. \n• Great for complex .NET testing needs. \nCons: \n• Has a steeper learning curve for new users due to the wide range of features. \n• Requires additional setup for non .NET environments.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 28,
+      "chunk_index": 80
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p28_c81",
+    "text": "ew users due to the wide range of features. \n• Requires additional setup for non .NET environments. \n• May need extra configuration for parallel execution in larger projects. \n \nWhat is Code Coverage?  \n• Code Coverage  is a metric used in Software Testing  that quantifies the extent to which \nthe source code of a program is tested. It measures the percentage of code executed by \nthe test suite, helping developers identify untested parts of an application. \n \nCommon Types of Code Coverage \n \n• Line Coverage – Tracks which lines of code were executed. \n• Branch Coverage – Tracks which branches (e.g., if/else conditions) were tested. \n• Function Coverage – Measures whether functions or methods were invoked. \n• Path Coverage – Looks at all possible execution paths through a codebase.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 28,
+      "chunk_index": 81
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p28_c82",
+    "text": "methods were invoked. \n• Path Coverage – Looks at all possible execution paths through a codebase. \n \nBenefits of Code Coverage \n \n• 1. Ensures Test Effectiveness  – High code coverage means a higher chance that bugs \nor regressions will be caught early in the development cycle. \n• 2. Improves Code Quality  – Writing tests forces developers to think through edge \ncases, leading to cleaner and more robust code. \n• 3. Reduces Risk of Uncovered Bugs  – Uncovered code is untested code. Without \ncoverage, you risk deploying parts of your application that haven’t been validated. \n• 4. Supports Refactoring  – When you know your code is covered by reliable tests, \nyou can refactor with confidence that you’re not breaking existing functionality.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 28,
+      "chunk_index": 82
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p28_c83",
+    "text": "reliable tests, \nyou can refactor with confidence that you’re not breaking existing functionality. \n \nNOTE: Code coverage is a powerful indicator of your testing strategy’s completeness, \nand SonarQube is one of the best tools  to help you measure and act on it. It bridges \nthe gap between testing and code quality, empowering development teams to write \nsafer, cleaner, and more maintainable code.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 28,
+      "chunk_index": 83
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p29_c84",
+    "text": "SonarQube: Your Code Quality Companion \n \n SonarQube  is a popular open-source platform that helps developers continuously \ninspect code quality and security. \n \nWhy Use SonarQube for Code Coverage? \n \n SonarQube integrates with your CI/CD pipeline and provides powerful visual reports \non code coverage, duplications, complexity, and potential bugs.  \n \nHere’s how it helps: \n \n  Visual Reporting  \nSonarQube presents code coverage metrics in easy-to-understand dashboards, \nhighlighting which files or modules lack test coverage. \n \n  Drill Down on Missed Coverage  \nYou can see exactly which lines or branches weren’t executed during tests, making it \neasy to pinpoint areas needing more attention.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 29,
+      "chunk_index": 84
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p29_c85",
+    "text": "r branches weren’t executed during tests, making it \neasy to pinpoint areas needing more attention. \n \n Seamless Integration  \nSonarQube works with tools like: \nJacoco (Java), Cobertura , Istanbul/nyc  (JavaScript/Node.js), coverage.py  (Python) \nand many more. \n \n Automation & CI/CD Ready  \nYou can integrate SonarQube into pipelines with Jenkins, GitHub Actions, Azure \nDevOps, or GitLab CI to make code quality checks automatic on every commit. \n \nCode Coverage with SonarQube",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 29,
+      "chunk_index": 85
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p30_c86",
+    "text": "What is Code Coverage? \nCode coverage  measures how much of your source code is executed by automated tests. It’s \nusually expressed as a percentage and helps teams understand test effectiveness. \n \nHow SonarQube Handles Code Coverage \nSonarQube does not run tests  itself. Instead, it: \n1. Imports coverage reports  generated by test/coverage tools (e.g., JaCoCo, Cobertura, \nLCOV). \n2. Analyzes and visualizes  coverage at project, module, file, and line levels. \n3. Enforces quality standards  using Quality Gates . \n \nKey Coverage Metrics in SonarQube \n Line Coverage  – % of executed lines \n Branch Coverage  – % of decision paths tested (if/else, switch) \n Overall Coverage  – Combined line + branch coverage \n Coverage on New Code  – Coverage added since the last version (most important i",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 30,
+      "chunk_index": 86
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p30_c87",
+    "text": "+ branch coverage \n Coverage on New Code  – Coverage added since the last version (most important in \nCI/CD)",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 30,
+      "chunk_index": 87
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p31_c88",
+    "text": "Typical Workflow \n1. Write unit/integration tests  \n2. Run tests with a coverage tool  \no Java: JaCoCo \no JavaScript/TypeScript: Jest, LCOV  \no Python: coverage.py  \n3. Generate coverage report  \n4. Run SonarScanner  \n5. SonarQube imports & displays coverage  \n6. Quality Gate passes/fails the build  \n \nExample: Java + JaCoCo + SonarQube \nSteps (conceptual):  \n Add JaCoCo plugin  to Maven/Gradle \n Run: mvn test \n JaCoCo creates jacoco.xml \n Configure SonarQube to read the report \n Run SonarScanner \nSonarQube then shows: \n Uncovered lines highlighted in red \n File-wise and class-wise coverage % \n \nQuality Gates & CI/CD \nA common Quality Gate rule: \n Coverage on New Code ≥ 80%  \nIf coverage drops below the threshold: \n  Build fails \n  Code cannot be merged (with GitHub/GitLab/Bitb",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 31,
+      "chunk_index": 88
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p31_c89",
+    "text": "rage drops below the threshold: \n  Build fails \n  Code cannot be merged (with GitHub/GitLab/Bitbucket integration) \nThis ensures new changes are always well-tested , even if legacy code has low coverage. \n \nWhy Coverage in SonarQube is Important \n Improves code reliability  \n Prevents untested code  from reaching production \n Encourages test-driven culture  \n Provides clear visibility  for developers & managers \n \nLimitations to Remember \n High coverage ≠ bug-free code \n Coverage measures execution , not test quality  \n Mock-heavy tests can inflate coverage without real validation \n \n \n \nHow SonarQube Works?  \n• SonarQube is the platform that continuously reviews source code quality.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 31,
+      "chunk_index": 89
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p31_c90",
+    "text": "How SonarQube Works?  \n• SonarQube is the platform that continuously reviews source code quality. It scans the \nsource code to find any problematic issues, then reports actionable information \ndirectly to the developers who developed the code. \n \n1. Source Code Analysis",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 31,
+      "chunk_index": 90
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p32_c91",
+    "text": "• Integration with Version Control Systems: SonarQube can integrate with popularly \nused version control systems like Git, SVN, and Mercurial. \n• Code Scanning:  When there is a commit of code changes into a repository, then \nSonarQube analyzes automatically for issues in the code. \n• Analysis Engines:  The analysis engines used by SonarQube include: \n– Static Analysis: It analyzes the code without its execution and identifies \npotential errors, vulnerabilities, and code smells. \n– Code metrics,  such as cyclomatic complexity, code coverage, and technical \ndebt, are computed. \n– Security analysi s identifies the possible security risks. \n– Quality gates define how much quality code should assure before merging or \nreleasing into production. \n \n2.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 32,
+      "chunk_index": 91
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p32_c92",
+    "text": "ates define how much quality code should assure before merging or \nreleasing into production. \n \n2. Issue Detection and Reporting  \n• Issues Identified:  SonarQube detects several issues such as: \n– Bugs: A potential error in the code. \n– Vulnerabilities:  Potential security flaws that can be exploited. \n– Code smells:  Signs of poor quality or maintainability of the code. \n– Hotspots:  Fragments of the code that must be payed attention to because they \nare complex or have technical debt. \n• Reporting Issues:  The software provides detailed reports of the issues found such as: \n– Issue Description:  A good description of the problem. \n– Severity:  The degree of an issue (minor, major, critical). \n– Location: Exact location in the source code.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 32,
+      "chunk_index": 92
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p32_c93",
+    "text": ":  The degree of an issue (minor, major, critical). \n– Location: Exact location in the source code. \n– Proposed Solutions:  The suggested solutions to this problem are. \n•  \n3. Quality Gates  \n• Customizable Quality Gates:  SonarQube provides an ability to define custom \nquality gates - thus defining the minimum acceptable levels for various metrics. \n• Project Evaluation: SonarQube evaluates the project based on these quality gates, \nwhich means there is a clear indication of the overall quality of the project. \n \n4. Visualization and Dashboards  \n• Project Dashboards: SonarQube also offers customizable dashboards, which help \ndisplay key metrics and trends for individual projects. \n• Global Dashboards: You can also create global dashboards that help you track the \noverall quality of your",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 32,
+      "chunk_index": 93
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p32_c94",
+    "text": "l Dashboards: You can also create global dashboards that help you track the \noverall quality of your codebase. \n \n5. Integration with Other Tools  \n• CI/CD Integration:  It supports integration with CI/CD pipelines to auto-run code \nquality checks. \n• IDE Plugins: The development teams can leverage the plugins through the popular \nIDE to easily access SonarQube. \n \nBenefits of SonarQube Source Code Coverage  \n• This too scans source code continuously. Its coverage on the source code will help you \nknow the percentage of your code that has been executed in the testing. That makes this \na really useful metric for showing the efficiency of test suites and identifying areas of \nvulnerability to bugs or security vulnerabilities.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 32,
+      "chunk_index": 94
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p33_c95",
+    "text": "1. Improved Code Quality  \n• Identification of Untested Code:  Identification of Untested Code High coverage \ngives you a guarantee of the fact that all your code is tested, leaving little chance for \nany undetected bugs or errors. \n• Targeted Testing:  Targeting low coverage areas, you can ensure priority testing while \nputting minimal emphasis on improving the code. \n2. Enhanced Code Reliability  \n• Early Detection of Issues:  With high coverage, the possibility of catching problems \nat the earliest development stage as a potential flaw, they don't then become severe \ndefects, is high. \n• Reduced Risk of Failures:   A more thoroughly tested codebase will fail less in \nproduction and interrupt fewer customers, making it much cheaper. \n3.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 33,
+      "chunk_index": 95
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p33_c96",
+    "text": "d codebase will fail less in \nproduction and interrupt fewer customers, making it much cheaper. \n3. Increased Confidence in Codebase  \n• Objective Measurement:  Objective Measurement Source code coverage is an \nobjective measure of the quality of code that can be delivered for smooth operation \nwith high reliability and stability of the codebase. \n• Improved Collaboration:  Thus, shared understanding of code coverage will likely \nhelp people in a team collaborate better and ultimately end up with better quality \ncode. \n4. Enhanced Security  \n• Detection of Vulnerabilities:  This may give a good coverage and identify security \nvulnerabilities that may have escaped the detection of either the tool or by a human.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 33,
+      "chunk_index": 96
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p33_c97",
+    "text": "ify security \nvulnerabilities that may have escaped the detection of either the tool or by a human. \n• Reduced Attack Surface:  The more your code is tested the lesser the attack surface, \nand hence your application becomes more resistant to various forms of security \nthreats. \n5. Improved Maintainability  \n• Clearer Codebase:  This may give a good coverage and identify security \nvulnerabilities that may have escaped the detection of either the tool or by a human. \n• Reduced Technical Debt:  The more your code is tested the lesser the attack surface, \nand hence your application becomes more resistant to various forms of security \nthreats. \n \nHow to Achieve High Source Code Coverage? \n Write Comprehensive Tests: Make sure that your tests would cover as many scenarios \nand edge cases as pos",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 33,
+      "chunk_index": 97
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p33_c98",
+    "text": "Comprehensive Tests: Make sure that your tests would cover as many scenarios \nand edge cases as possible. \n Use Code Coverage Tools: SonarQube, among others, may present you with a detailed \nreport on your code coverage. \n Set Realistic Goals:  Set coverage targets and track them over time. \n Prioritize Testing: Concentrate on testing high-risk areas that play a critical role in the \nfunctionality and security of an application. \n Refactor Code: Refactor code Rewrite your code to be more testable and higher \ncoverage. \n \nSonarQube - Code Quality Analysis . \n \nSoftware Quality Measurement  \n• When creating software, the code should have the following characteristics:",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 33,
+      "chunk_index": 98
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p34_c99",
+    "text": "• The code should follow a specific convention \n• The code should be following established good practices and have been followed \n• Checked for potential bugs and performance, security, or vulnerabilities issues \n• Is the code duplicated anywhere \n• Does the code make logical sense, or is it too complex \n• Does the public API have good documentation and comments \n• Does the code have unit tests \n• Doe the code follow good software design and architecture principles. \n \nDynamic code analysis  \n• Code Analysis relies on studying how the code behaves during execution. The \nobjective is to find errors in a program while it is running, rather than by repeatedly \nexamining the code offline.  \n \nSome things that Dynamic code analysis does are  \n• Code Coverage: Computing how much a piece of code",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 34,
+      "chunk_index": 99
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p34_c100",
+    "text": "me things that Dynamic code analysis does are  \n• Code Coverage: Computing how much a piece of code gets tested by test suites \n• Memory error detection: Checking whether or not memory leaks or errors occur \n• Fault localization: Locating the buggy code to a specific location \n• Invariant Inference: Observes the values that the program computes, and then report \nproperties that were true over the observed executions, and this likely true over all \nexecutions. \n• Security Analysis: Detect security problems. \n• Concurrency errors: Dynamic Uses runtime error detection to expose defects such \nas race conditions, exceptions, resource and memory leaks, and security attack \nvulnerabilities \n• Program slicing: Consists of reducing the program to the minimum form that still \nproduces the selected b",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 34,
+      "chunk_index": 100
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p34_c101",
+    "text": "am slicing: Consists of reducing the program to the minimum form that still \nproduces the selected behavior. \n• Performance Analysis: dynamically tracing software applications at runtime and \ncaptures data that can be used to analyze and identify the causes of poor performance. \n \nStatic Code Analysis  \n• Static code analysis is done without executing any of the code. It is a collection of \nalgorithms and techniques to analyze source code to automatically find potential \nerrors and poor coding practices. This is done with compiler errors and run-time \ndebugging techniques such as white box testing. Static code analysis is also \nconsidered a way to automate code review process.  \nThe tasks involved in static code analysis can be divided as such: \n• Detecting errors in programs \n• Recommenda",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 34,
+      "chunk_index": 101
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p34_c102",
+    "text": "volved in static code analysis can be divided as such: \n• Detecting errors in programs \n• Recommendations on code formatting with a formatter \n• Metrics computation, which gives you back a rating on how well your code is. \n \nSonarQube Benefits  \n• CI tools do not have a plugin which would make all of these tools work easily \ntogether \n• CI tools do not have plugins to provide nice drill-down features that SonarQube has \n• CI Plugins does not talk about overall compliance value \n• CI plugins do not provide managerial perspective \n• There is no CI plugin for Design or Architectural issues \n• CI plugins do not provide a dashboard for overall project quality",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 34,
+      "chunk_index": 102
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p35_c103",
+    "text": "Code Quality Analysis with SonarQube \n• SonarQube  is an open source static code quality and security testing tool that can be \nintegrated with your CI/CD tool or executed locally. \n• SonarQube helps delivering Clean Code . \nClean Code is code that's easy to read, maintain, understand and change through structure \nand consistency yet remains robust and secure to withstand performance demands. It lets you \nget the most value out of your software \n \n• Sonar defines Clean Code as code that has the following attributes: consistency, \nintentionality,  adaptability,  and responsibility.  \n \n \n• The focus is mainly on new code, to ensure it is \"clean\" and \"safe\", even though it's \npossible to set conditions related to the whole code.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 35,
+      "chunk_index": 103
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p35_c104",
+    "text": "e it is \"clean\" and \"safe\", even though it's \npossible to set conditions related to the whole code. \n• It analyzes the source code against a set of coding rules  related to the respective Clean \nCode attributes to ensure that. The applicable coding rules depend on the \nenabled quality profile  and the source code language being used. An issue is created \nfor each coding rule that is broken; it can be one of: bug, vulnerability, security \nhotspot, or code smell. \n• In SonarQube, each project is associated to one Quality Gate , which provides an high-\nlevel go/no go decision on the code changes that were made based on a code quality \npolicy. \n• Each Quality Gate is composed of conditions, that assess code quality metrics in the \ncontext of the project, producing measures.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 35,
+      "chunk_index": 104
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p35_c105",
+    "text": "of conditions, that assess code quality metrics in the \ncontext of the project, producing measures. As an example, one of these metrics is \n\"new issues\" (i.e., issues found on the new code that break the clean code attributes \nmentioned above). \n• If all conditions are met, then the Quality Gate is \"green\" (i.e., ok); otherwise, it will \nbe \"red\" (i.e., failing).",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 35,
+      "chunk_index": 105
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p36_c106",
+    "text": "SonarQube and DevOps  \nSonarQube is another interesting DevOps tool since it offers a common platform for continuous \nsource code quality inspections. Integration of SonarQube in the context of the practice of \nDevOps improves all the processes involved in developing software and delivers better \nproducts. \n \nHere's how SonarQube can benefit DevOps teams:  \n Continuous Integration (CI):  SonarQube integrates very smoothly with CI pipelines \nfor one to realize analysis of changes in code coupled with immediate feedback on \nquality of code.  \n Continuous Delivery:  In CD, SonarQube provides potential errors early in the \ndevelopment cycle so that only the best code reaches the production environment.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 36,
+      "chunk_index": 106
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p36_c107",
+    "text": "rors early in the \ndevelopment cycle so that only the best code reaches the production environment.  \n Quality Gates:  SonarQube can be set to define quality gates that must be met before \nthe code could be allowed to merge or release; this means only such code meeting \npredefined quality standards gets promoted to higher environments.  \n Technical Debt Management:  Through the identification and prioritization of \npotential refactoring areas, SonarQube is also able to manage technical debt.  \n Risk Mitigation:  Software risk mitigation also reduces the risks of failure and \ndisturbance beforehand by detecting the potential problems.  \n Improved Coordination:  SonarQube has a common platform where teams can share \nmetrics of code quality, thus supporting team coordination toward contin",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 36,
+      "chunk_index": 107
+    }
+  },
+  {
+    "id": "DEVOPS@ UNIT-2.pdf_p36_c108",
+    "text": "form where teams can share \nmetrics of code quality, thus supporting team coordination toward continuous \nimprovement.",
+    "metadata": {
+      "source": "DEVOPS@ UNIT-2.pdf",
+      "page": 36,
+      "chunk_index": 108
+    }
+  }
+]

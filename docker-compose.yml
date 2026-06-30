@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  # Database Node
+  mongo:
+    image: mongo:6.0
+    container_name: docutrust-db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - docutrust-network
+
+  # API Service Node
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: docutrust-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - MONGODB_URI=mongodb://mongo:27017
+      - DATABASE_NAME=docutrust
+      - JWT_SECRET=8e847c2a71bf68a18357f8976b911c0fcd14c330f6bbbe83cd06981cfb2661d4
+      - JWT_ALGORITHM=HS256
+      - ACCESS_TOKEN_EXPIRE_MINUTES=1440
+      - STORAGE_DIR=/app/storage
+    volumes:
+      - backend-storage:/app/storage
+    depends_on:
+      - mongo
+    networks:
+      - docutrust-network
+
+  # Nginx Client Node
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: docutrust-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - docutrust-network
+
+volumes:
+  mongo-data:
+  backend-storage:
+
+networks:
+  docutrust-network:
+    driver: bridge
